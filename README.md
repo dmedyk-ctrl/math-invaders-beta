@@ -27,14 +27,12 @@ Va dans **[Releases](../../releases/latest)** et prends l'archive de ton systèm
 3. Windows affiche un écran bleu **« Windows a protégé votre PC »** → clique sur **« Informations complémentaires »** puis **« Exécuter quand même »**.
 
 ### 🍎 macOS
-1. Décompresse le `.zip` → tu obtiens **`Math Invaders.app`**.
-2. Au **premier lancement**, un double-clic sera **bloqué** (« développeur non identifié »). Il faut donc :
-   - **Clic droit** (ou Ctrl+clic) sur `Math Invaders.app` → **Ouvrir** → dans la fenêtre, re-clique **Ouvrir**.
-   - Si macOS refuse toujours (« l'app est endommagée »), ouvre **Terminal** et lance cette commande, puis réessaie :
-     ```
-     xattr -cr "/chemin/vers/Math Invaders.app"
-     ```
-     (astuce : tape `xattr -cr ` puis glisse-dépose l'app dans le Terminal pour insérer le chemin, et Entrée.)
+1. Décompresse le `.zip` → tu obtiens **`Math Invaders.app`** (tu peux la ranger dans **Applications**).
+2. Double-clique dessus : macOS la **bloque** au premier lancement (« Apple ne peut pas vérifier… »). Clique sur **Terminé** / **OK**.
+3. Ouvre **Réglages Système → Confidentialité et sécurité**, descends tout en bas : à côté de « Math Invaders » a été bloqué, clique sur **Ouvrir quand même**, puis confirme (mot de passe ou Touch ID).
+4. C'est fait : les lancements suivants se font normalement par double-clic.
+
+**Si macOS dit que l'app est « endommagée »** (version 0.3.0 ou plus ancienne) : ouvre **Terminal**, tape `xattr -cr ` (avec l'espace à la fin), glisse-dépose l'app dans la fenêtre du Terminal, appuie sur Entrée, puis relance le jeu.
 
 ### 🐧 Linux
 ```bash
